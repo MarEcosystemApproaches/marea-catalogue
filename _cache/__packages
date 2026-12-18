@@ -1,0 +1,16 @@
+ggplot2
+plotly
+dplyr
+sf
+marea
+mapgl
+purrr
+terra
+tidyterra
+patchwork
+tidyr
+stringr
+kableExtra
+abind
+stars
+exactextractr

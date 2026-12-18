@@ -1,0 +1,200 @@
+setup-azmp_satellite_temperature	
+plot-azmp-satellite-temperature	data	global_cols2
+calc-trends-azmp_satellite_temperature	global_cols2
+plot-trends-azmp-satellite-temperature	slopes_p2
+plot-trends-azmp-satellite-temperature-map	indicator	merge
+get-data-azmp_satellite_temperature	azmp_satellite_temperature	data
+unnamed-chunk-3	
+setup-azmp_surface_temperature	
+plot-azmp-surface-temperature	data
+calc-trends-azmp_surface_temperature	data
+get-data-azmp_surface_temperature	azmp_surface_temperature	data
+unnamed-chunk-4	
+setup-azmp_bottom_temperature	global_cols2
+unnamed-chunk-5	
+plot-azmp-bottom-temperature	data	global_cols2
+calc-trends-azmp_bottom_temperature	data	global_cols2
+plot-trends-azmp-bottom-temperature	slopes_p2
+plot-trends-azmp-bottom-temperature-map	indicator	merge
+get-data-azmp_bottom_temperature	azmp_bottom_temperature	data
+unnamed-chunk-6	
+setup-glorys-bottom-temperature	glorys_bottom_temperature
+plot-glorys-bottom-temperature	coastline	data	global_cols2	r_stack
+calc-trends-glorys-bottom-temperature	global_cols2	r_stack	sf
+plot-trends-glorys-bottom-temperature	p_slopes_merge
+plot-trends-glorys-bottom-temperature-map	glorys_august_slope	glorys_mean	nafo_zones_august_trend_means	nafo_zones_mean_means	sf
+get-data-glorys-bottom-temperature	data	glorys_bottom_temperature
+unnamed-chunk-7	
+setup-azmp_salinity	
+plot-azmp-salinity	data
+calc-trends-azmp_salinity	data
+get-data-azmp_salinity	azmp_salinity	data
+unnamed-chunk-8	
+setup-azmp_stratification	
+plot-azmp-stratification	data
+calc-trends-azmp_stratification	data
+get-data-azmp_stratification	azmp_stratification	data
+unnamed-chunk-9	data	p
+setup-amo	
+plot-amo	data
+unnamed-chunk-10	
+calc-trends-amo	data
+get-data-amo	amo	data
+unnamed-chunk-11	data	p
+setup-ao	
+plot-ao	data
+unnamed-chunk-12	
+calc-trends-ao	data
+get-data-ao	ao	data
+unnamed-chunk-13	
+setup-nao	
+plot-nao	data
+calc-trends-nao	data
+get-data-nao	data	nao
+unnamed-chunk-14	
+setup-npgo	
+plot-npgo	data
+calc-trends-npgo	data
+get-data-npgo	data	npgo
+unnamed-chunk-15	
+setup-oni	
+plot-oni	data
+calc-trends-oni	data
+get-data-oni	data	oni
+setup-soi	
+plot-soi	data
+calc-trends-soi	data
+get-data-soi	data	soi
+unnamed-chunk-16	
+setup-pdo	
+plot-pdo	data
+calc-trends-pdo	data
+get-data-pdo	data	pdo
+unnamed-chunk-17	
+setup-eco_indicators_fishing	
+plot-eco-indicators-fishing	data	global_cols2
+calc-trends-eco-indicators-fishing	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-fishing	p_slopes
+make-table-per-zone-fishing	data	global_cols2
+get-data-eco_indicators_fishing	data	eco_indicators
+unnamed-chunk-18	
+setup-eco_indicators_topfoodweb	
+plot-eco-indicators-topfoodweb	data	global_cols3
+calc-trends-eco_indicators_topfoodweb	data	global_cols3
+plot-trends-eco-indicators-topfoodweb	p_slopes
+make-table-per-zone-topfoodweb	data	global_cols2
+get-data-eco_indicators_topfoodweb	data	eco_indicators
+unnamed-chunk-19	
+setup-eco_indicators_eco-resistance	
+plot-eco-indicators-eco-resistance	data	global_cols3
+calc-trends-eco_indicators_eco-resistance	data	global_cols3
+plot-trends-eco-indicators-eco-resistance	p_slopes
+make-table-per-zone-eco-resistance	data	global_cols2
+get-data-eco_indicators_eco-resistance	data	eco_indicators
+unnamed-chunk-20	
+setup-eco_indicators_biomassFG	
+plot-eco-indicators-biomassFG	data	global_cols2
+calc-trends-eco-indicators-biomassFG	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-biomassFG	p_slopes
+make-table-per-zone-biomassFG	data	global_cols2
+get-data-eco_indicators_biomassFG	data	eco_indicators
+unnamed-chunk-21	
+setup-eco_indicators_biomassTG	
+plot-eco-indicators-biomassTG	data	global_cols2
+calc-trends-eco-indicators-biomassTG	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-biomassTG	p_slopes
+make-table-per-zone-biomassTG	data	global_cols2
+get-data-eco_indicators_biomassTG	data	eco_indicators
+unnamed-chunk-22	
+setup-eco_indicators_biomassTL	
+plot-eco-indicators-biomassTL	data	global_cols2
+calc-trends-eco-indicators-biomassTL	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-biomassTL	p_slopes
+make-table-per-zone-biomassTL	data	global_cols2
+get-data-eco_indicators_biomassTL	data	eco_indicators
+unnamed-chunk-23	
+setup-eco_indicators_CVBiomass	
+plot-eco-indicators-CVBiomass	data	global_cols2
+calc-trends-eco-indicators-CVBiomass	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-CVBiomass	p_slopes
+make-table-per-zone-CVBiomass	data	global_cols2
+get-data-eco_indicators_CVBiomass	data	eco_indicators
+unnamed-chunk-24	
+setup-eco_indicators_distFP	
+plot-eco-indicators-distFP	data	global_cols3
+calc-trends-eco-indicators-distFP	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-distFP	p_slopes
+make-table-per-zone-distFP	data	global_cols2
+get-data-eco_indicators_distFP	data	eco_indicators
+unnamed-chunk-25	
+setup-eco_indicators_size	
+plot-eco-indicators-size	data	global_cols3
+calc-trends-eco_indicators_size	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-size	p_slopes
+make-table-per-zone-size	data	global_cols2
+get-data-eco_indicators_size	data	eco_indicators
+unnamed-chunk-26	
+setup-eco_indicators_structuralChange	
+plot-eco-indicators-structuralChange	data	global_cols3
+calc-trends-eco_indicators_structuralChange	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-structuralChange	p_slopes
+make-table-per-zone-structuralChange	data	global_cols2
+get-data-eco_indicators_structuralChange	data	eco_indicators
+unnamed-chunk-27	
+setup-eco_indicators_fp	
+plot-eco-indicators-fp	data	global_cols3
+calc-trends-eco-indicators-fp	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-fp	p_slopes
+make-table-per-zone-fp	data	global_cols2
+get-data-eco_indicators_fp	data	eco_indicators
+unnamed-chunk-28	
+setup-eco_indicators_ccondition	
+plot-eco-indicators-ccondition	data	global_cols3
+calc-trends-eco_indicators_ccondition-2	data	global_cols3
+plot-trends-eco-indicators-ccondition	p_slopes
+make-table-per-zone-ccondition	data	global_cols2
+get-data-eco_indicators_ccondition	data	eco_indicators
+unnamed-chunk-29	
+setup-eco_indicators_biodiversity	
+plot-eco-indicators-biodiversity	data	global_cols3
+calc-trends-eco_indicators_biodiversity	data	global_cols3
+plot-trends-eco-indicators-biodiversity	p_slopes
+make-table-per-zone-biodiversity	data	global_cols2
+get-data-eco_indicators_biodiversity	data	eco_indicators
+unnamed-chunk-30	
+setup-grey_seals	
+plot-grey_seals	data
+calc-trends-grey_seals	data
+get-data-grey_seals	data	grey_seals
+unnamed-chunk-31	
+setup-satellite-ocean-colour	data	global_cols2	satellite_ocean_colour
+plot-satellite-ocean-colour	amplitude	coastline	magnitude	mean	t_duration	t_start	years
+calc-trends-satellite-ocean-colour	amplitude	magnitude	mean	sf	t_duration	t_start
+plot-trends-satellite-ocean-colour	
+plot-trends-satellite-ocean-colour-map	
+get-data-satellite-ocean-colour	satellite_ocean_colour
+calc-trends-satellite-ocean-colour-table	long_merge	mean	nafo_means_amplitude	nafo_means_mean	nafo_means_t_duration	nafo_means_t_start	overall_mean
+plot-timeseries-satellite-ocean-colour	nafo_plot
+summary-table-satellite-ocean-colour	nafo_trends_table_sum	timespan
+calc-trends-satellite-ocean-colour-vals	long_merge	mean	nafo_means_amplitude	nafo_means_mean	nafo_means_t_duration	nafo_means_t_start
+setup-eco_indicators_biomassComm	
+plot-eco-indicators-biomassComm	data	global_cols2
+calc-trends-eco-indicators-biomassComm	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-biomassComm	p_slopes
+make-table-per-zone-biomassComm	data	global_cols2	timespan
+get-data-eco_indicators_biomassComm	data	eco_indicators
+setup-eco_indicators_biomassInd	
+plot-eco-indicators-biomassInd	data	global_cols2
+calc-trends-eco-indicators-biomassInd	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-biomassInd	p_slopes
+make-table-per-zone-biomassInd	data	global_cols2
+get-data-eco_indicators_biomassInd	data	eco_indicators
+setup-eco_indicators-fp-comm	
+plot-eco-indicators-fp-comm	data	global_cols3
+calc-trends-eco-indicators-fp-comm	data	global_cols3	ss_plot_cols
+plot-trends-eco-indicators-fp-comm	p_slopes
+make-table-per-zone-fp-comm	data	global_cols2
+get-data-eco_indicators-fp-comm	data	eco_indicators
+unnamed-chunk-32	
+unnamed-chunk-33	
+unnamed-chunk-34	
